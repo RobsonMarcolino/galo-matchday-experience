@@ -2,6 +2,8 @@
 
 Uma experiência interativa de dia de jogo feita para portfólio. Explore uma arena 3D à noite, escolha lugares, compare setores e percorra uma compra de ingresso simulada.
 
+**Demonstração:** <https://robsonmarcolino.github.io/galo-matchday-experience/>
+
 ## Executar localmente
 
 O projeto é estático e não precisa instalar dependências. Na pasta do projeto, inicie um servidor local:
