@@ -1,0 +1,422 @@
+#mrvgl .arena-modes {
+  margin-block: 8px;
+}
+
+#mrvgl .arena-mode-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#mrvgl .arena-mode-buttons button {
+  min-block-size: 44px;
+}
+
+#mrvgl .arena-mode-buttons button[aria-pressed="true"] {
+  border-color: var(--gold);
+  outline: none;
+  background: #e8b830;
+  color: #111318;
+}
+
+#mrvgl .arena-mode-buttons button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+#mrvgl .arena-mode-status {
+  margin: 8px 0 0;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--gold);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#mrvgl .arena-mode-live {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+#mrvgl .ticket-bar {
+  margin-top: 10px;
+  padding: clamp(10px, 2vw, 16px);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--gold);
+  border-radius: 12px;
+  scroll-margin-block-start: 12px;
+}
+
+#mrvgl .ticket-bar-head,
+#mrvgl .ticket-pass-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 16px;
+}
+
+#mrvgl .ticket-bar-head h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+#mrvgl .ticket-bar-caption,
+#mrvgl .ticket-dialog-head p,
+#mrvgl .ticket-order-empty {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#mrvgl .ticket-seat-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+#mrvgl .ticket-seat-grid[data-comparison] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+#mrvgl .ticket-seat-card {
+  display: grid;
+  grid-template-areas: "heading actions" "details actions";
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 16px;
+  min-inline-size: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--bg);
+}
+
+#mrvgl .ticket-seat-grid[data-comparison] .ticket-seat-card {
+  grid-template: "heading" "details" "actions" / minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+  align-items: start;
+}
+
+#mrvgl .ticket-seat-card[data-view="1"] {
+  border-block-start: 3px solid #f2c230;
+}
+
+#mrvgl .ticket-seat-card[data-view="2"] {
+  border-block-start: 3px solid #22d3ee;
+}
+
+#mrvgl .ticket-seat-heading {
+  grid-area: heading;
+  margin: 0;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+#mrvgl .ticket-seat-heading h4 {
+  margin: 0;
+  font: inherit;
+}
+
+#mrvgl .ticket-seat-kind {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+#mrvgl .ticket-seat-details {
+  grid-area: details;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  min-inline-size: 0;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+#mrvgl .ticket-seat-details > div {
+  min-inline-size: 0;
+}
+
+#mrvgl .ticket-seat-details dt {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+#mrvgl .ticket-seat-details dd {
+  margin: 2px 0 0;
+  color: var(--text);
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+#mrvgl .ticket-bar-actions,
+#mrvgl .ticket-seat-actions,
+#mrvgl .ticket-pass-actions,
+#mrvgl .ticket-dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+#mrvgl .ticket-seat-actions {
+  grid-area: actions;
+  justify-content: space-between;
+}
+
+#mrvgl .ticket-seat-actions .ticket-price {
+  font-size: 19px;
+  font-weight: 750;
+}
+
+#mrvgl .ticket-price {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+#mrvgl .ticket-button {
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+#mrvgl .ticket-button:hover {
+  border-color: var(--gold);
+}
+
+#mrvgl .ticket-primary {
+  border-color: #c9a227;
+  background: #e8b830;
+  color: #111318;
+}
+
+#mrvgl .ticket-primary:hover:not([aria-disabled="true"]) {
+  background: #f2c64d;
+}
+
+#mrvgl .ticket-button[aria-disabled="true"] {
+  border-color: var(--border);
+  background: var(--panel);
+  color: var(--muted);
+  cursor: default;
+}
+
+#mrvgl .ticket-map-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 3px;
+}
+
+#mrvgl .ticket-bar:focus-visible,
+#mrvgl .ticket-map-link:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+#mrvgl .ticket-announcement {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+#mrvgl .ticket-dialog {
+  inline-size: min(560px, calc(100% - 28px));
+  max-block-size: calc(100% - 32px);
+  max-block-size: calc(100dvh - 32px);
+  margin: auto;
+  padding: clamp(14px, 4vw, 24px);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: 0 16px 60px rgba(0, 0, 0, .35);
+}
+
+#mrvgl .ticket-dialog::backdrop {
+  background: rgba(3, 5, 10, .7);
+}
+
+#mrvgl .ticket-dialog-head,
+#mrvgl .ticket-order-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#mrvgl .ticket-dialog-head {
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+#mrvgl #ticket-dialog-title {
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+#mrvgl .ticket-dialog-close {
+  min-width: 44px;
+  font-size: 20px;
+}
+
+#mrvgl .ticket-order-list {
+  margin: 0;
+  padding: 0;
+  border-block-start: 1px solid var(--border);
+  list-style: none;
+}
+
+#mrvgl .ticket-order-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 5px 12px;
+  padding: 10px 0;
+  border-block-end: 1px solid var(--border);
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+#mrvgl .ticket-remove {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding-inline: 9px;
+  font-size: 13px;
+}
+
+#mrvgl .ticket-order-total {
+  margin-top: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+#mrvgl .ticket-receipt-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#mrvgl .ticket-pass {
+  min-inline-size: 0;
+  padding: clamp(10px, 3vw, 16px) clamp(10px, 3vw, 16px) 12px;
+  border: 1px solid var(--border);
+  border-block-start: 3px solid var(--gold);
+  border-radius: 11px;
+  background: var(--bg);
+}
+
+#mrvgl .ticket-pass-head {
+  margin-bottom: 10px;
+}
+
+#mrvgl .ticket-pass-head strong {
+  font-size: 18px;
+  font-weight: 750;
+}
+
+#mrvgl .ticket-pass-mark {
+  display: inline-block;
+  padding: 4px 7px;
+  border-radius: 4px;
+  background: #e8b830;
+  color: #111318;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: .045em;
+}
+
+#mrvgl .ticket-pass .ticket-seat-details {
+  margin: 6px 0 0;
+}
+
+#mrvgl .ticket-pass-actions {
+  justify-content: space-between;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-block-start: 1px dashed var(--gold);
+}
+
+#mrvgl .ticket-route-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#mrvgl .ticket-route-status:not(:empty) {
+  margin-top: 10px;
+}
+
+#mrvgl .ticket-dialog-actions {
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+
+#mrvgl .ticket-bar[hidden],
+#mrvgl .ticket-map-link[hidden],
+#mrvgl .ticket-bar [hidden],
+#mrvgl .ticket-dialog [hidden] {
+  display: none;
+}
+
+/* A vista 3D muda de orientação a 560 px da área útil, antes das margens e do espaçamento da página. */
+@media (max-width: 616px) {
+  #mrvgl .ticket-seat-grid[data-comparison] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #mrvgl .ticket-seat-card {
+    grid-template: "heading" "details" "actions" / minmax(0, 1fr);
+  }
+
+  #mrvgl .ticket-seat-actions {
+    margin-top: 2px;
+    padding-top: 6px;
+    border-block-start: 1px solid var(--border);
+  }
+}
+
+@media (max-width: 480px) {
+  #mrvgl .ticket-dialog-actions > *,
+  #mrvgl .ticket-dialog-actions form > button {
+    width: 100%;
+  }
+}
